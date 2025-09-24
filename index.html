@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Home Page Container -->
+    <div id="homeContainer" class="home-container">
+        <!-- Navigation Header -->
+        <nav class="home-nav">
+            <div class="nav-content">
+                <div class="logo" id="mainAppLogo" style="cursor: pointer;">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Smart Study Planner</span>
+                </div>
+                <div class="nav-buttons">
+                    <button class="btn btn-secondary" id="homeLoginBtn">Login</button>
+                    <button class="btn btn-primary" id="homeRegisterBtn">Get Started</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1> Smart study planner</h1>
+                    <p class="hero-subtitle">A simple study planner for students. Keep track of your assignments and study schedule easily.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-large" id="heroGetStarted">
+                            <i class="fas fa-rocket"></i>
+                            Start Planning Now
+                        </button>
+                        <button class="btn btn-secondary btn-large" id="heroLearnMore">
+                            <i class="fas fa-play-circle"></i>
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+                <div class="dashboard-preview">
+                    <div class="preview-header">
+                        <div class="preview-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span class="preview-title">Study Dashboard</span>
+                    </div>
+                    <div class="preview-content">
+                        <div class="preview-card">
+                            <i class="fas fa-tasks"></i>
+                            <span>Tasks</span>
+                        </div>
+                        <div class="preview-card">
+                            <i class="fas fa-calendar"></i>
+                            <span>Calendar</span>
+                        </div>
+                        <div class="preview-card">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Progress</span>
+                        </div>
+                        <div class="preview-card">
+                            <i class="fas fa-trophy"></i>
+                            <span>Goals</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Features</h2>
+                    <p>Simple tools to help you organize your studies</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <h3>Task Management</h3>
+                        <p>Add and organize your assignments and homework. Set due dates and mark them as complete.</p>
+                        <ul class="feature-list">
+                            <li>Add tasks with due dates</li>
+                            <li>Mark tasks as complete</li>
+                            <li>Sort by subject</li>
+                        </ul>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h3>Calendar View</h3>
+                        <p>View your tasks and assignments in a monthly calendar format.</p>
+                        <ul class="feature-list">
+                            <li>Monthly calendar</li>
+                            <li>See all your tasks</li>
+                            <li>Easy navigation</li>
+                        </ul>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Study Goals</h3>
+                        <p>Set simple study goals and track your progress.</p>
+                        <ul class="feature-list">
+                            <li>Set study goals</li>
+                            <li>Track progress</li>
+                            <li>Stay motivated</li>
+                        </ul>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Progress Stats</h3>
+                        <p>See basic statistics about your completed tasks and study habits.</p>
+                        <ul class="feature-list">
+                            <li>Task completion count</li>
+                            <li>Study streak</li>
+                            <li>Simple charts</li>
+                        </ul>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Subject Categories</h3>
+                        <p>Organize tasks by different subjects and courses.</p>
+                        <ul class="feature-list">
+                            <li>Programming subjects</li>
+                            <li>Math and theory</li>
+                            <li>Project work</li>
+                        </ul>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <h3>User Profile</h3>
+                        <p>Basic profile page to store your information and view your activity.</p>
+                        <ul class="feature-list">
+                            <li>Save your details</li>
+                            <li>View recent activity</li>
+                            <li>Edit profile info</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Footer -->
+        <footer class="home-footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span>Smart Study Planner</span>
+                    </div>
+                    <div class="footer-text">
+                        <p>Empowering students to achieve academic excellence through smart planning and organization.</p>
+                        <p>&copy; 2025 Smart Study Planner. Built for students, by students.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Authentication Container -->
+    <div id="authContainer" class="auth-container" style="display: none;">
+        <!-- Login Form -->
+        <div id="loginForm" class="auth-form active">
+            <div class="auth-header">
+                <button class="back-to-home-btn" id="backToHomeFromLogin">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Home
+                </button>
+                <i class="fas fa-graduation-cap"></i>
+                <h2>Smart Study Planner</h2>
+                <p>Sign in to your account</p>
+            </div>
+            <form id="loginFormElement">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" required placeholder="Enter your email" autofocus>
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" required placeholder="Enter your password">
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Sign In</button>
+            </form>
+            <div class="auth-footer">
+                <p>Don't have an account? <a href="#" id="showRegister">Sign up here</a></p>
+            </div>
+        </div>
+
+        <!-- Registration Form -->
+        <div id="registerForm" class="auth-form">
+            <div class="auth-header">
+                <button class="back-to-home-btn" id="backToHomeFromRegister">
+                    <i class="fas fa-arrow-left"></i>
+                    Back to Home
+                </button>
+                <i class="fas fa-graduation-cap"></i>
+                <h2>Create Account</h2>
+                <p>Join Smart Study Planner</p>
+            </div>
+            <form id="registerFormElement">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="firstName">First Name</label>
+                        <input type="text" id="firstName" required placeholder="First name">
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name</label>
+                        <input type="text" id="lastName" required placeholder="Last name">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="registerEmail">Email</label>
+                    <input type="email" id="registerEmail" required placeholder="Enter your email">
+                </div>
+                <div class="form-group">
+                    <label for="registerPassword">Password</label>
+                    <input type="password" id="registerPassword" required placeholder="Create a password" minlength="6">
+                </div>
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" required placeholder="Confirm your password">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="studentId">Student ID</label>
+                        <input type="text" id="studentId" placeholder="Your student ID">
+                    </div>
+                    <div class="form-group">
+                        <label for="year">Academic Year</label>
+                        <select id="year">
+                            <option value="">Select Year</option>
+                            <option value="1st Year">1st Year</option>
+                            <option value="2nd Year">2nd Year</option>
+                            <option value="3rd Year">3rd Year</option>
+                            <option value="4th Year">4th Year</option>
+                            <option value="Graduate">Graduate</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="department">Department</label>
+                    <select id="department">
+                        <option value="">Select Department</option>
+                        <option value="Computer Science Engineering">Computer Science Engineering</option>
+                        <option value="Information Technology">Information Technology</option>
+                        <option value="Electronics & Communication">Electronics & Communication</option>
+                        <option value="Mechanical Engineering">Mechanical Engineering</option>
+                        <option value="Civil Engineering">Civil Engineering</option>
+                        <option value="Electrical Engineering">Electrical Engineering</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="college">College/University</label>
+                    <input type="text" id="college" placeholder="Your institution name">
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Create Account</button>
+            </form>
+            <div class="auth-footer">
+                <p>Already have an account? <a href="#" id="showLogin">Sign in here</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="app-container" id="mainApp" style="display: none;">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo" id="mainAppLogoHeader" style="cursor: pointer;">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h1>Smart Study Planner</h1>
+                </div>
+                <div class="header-user">
+                    <div class="user-info">
+                        <div class="user-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="user-details">
+                            <span class="user-name" id="userName">Student Name</span>
+                            <span class="user-role" id="userRole">CSE Student</span>
+                        </div>
+                    </div>
+                    <div class="header-stats">
+                        <div class="stat-item">
+                            <span class="stat-value" id="totalTasks">0</span>
+                            <span class="stat-label">Total Tasks</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value" id="completedTasks">0</span>
+                            <span class="stat-label">Completed</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value" id="studyStreak">0</span>
+                            <span class="stat-label">Study Streak</span>
+                        </div>
+                    </div>
+                    <div class="user-menu">
+                        <button class="btn btn-secondary" id="userMenuBtn">
+                            <i class="fas fa-cog"></i>
+                        </button>
+                        <div class="dropdown-menu" id="userDropdown">
+                            <a href="#" id="profileBtn"><i class="fas fa-user"></i> Profile</a>
+                            <a href="#" id="settingsBtn"><i class="fas fa-cog"></i> Settings</a>
+                            <a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="navigation">
+            <button class="nav-btn active" data-tab="dashboard">
+                <i class="fas fa-tachometer-alt"></i>
+                Dashboard
+            </button>
+            <button class="nav-btn" data-tab="tasks">
+                <i class="fas fa-tasks"></i>
+                Tasks
+            </button>
+            <button class="nav-btn" data-tab="calendar">
+                <i class="fas fa-calendar-alt"></i>
+                Calendar
+            </button>
+            <button class="nav-btn" data-tab="goals">
+                <i class="fas fa-target"></i>
+                Goals
+            </button>
+            <button class="nav-btn" data-tab="analytics">
+                <i class="fas fa-chart-line"></i>
+                Analytics
+            </button>
+            <button class="nav-btn" data-tab="profile">
+                <i class="fas fa-user-circle"></i>
+                Profile
+            </button>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Dashboard Tab -->
+            <div class="tab-content active" id="dashboard">
+                <div class="dashboard-grid">
+                    <!-- Quick Add Task -->
+                    <div class="card quick-add-card">
+                        <h3><i class="fas fa-plus-circle"></i> Quick Add Task</h3>
+                        <form id="quickTaskForm">
+                            <input type="text" id="quickTaskTitle" placeholder="Enter task title..." required>
+                            <div class="form-row">
+                                <select id="quickTaskSubject">
+                                    <option value="">Select Subject</option>
+                                    <optgroup label="Programming Languages">
+                                        <option value="C Programming">C Programming</option>
+                                        <option value="Java">Java</option>
+                                        <option value="Python">Python</option>
+                                        <option value="C++">C++</option>
+                                        <option value="JavaScript">JavaScript</option>
+                                    </optgroup>
+                                    <optgroup label="Core CSE Subjects">
+                                        <option value="Data Structures">Data Structures</option>
+                                        <option value="Algorithms">Algorithms</option>
+                                        <option value="Database Management">Database Management</option>
+                                        <option value="Computer Networks">Computer Networks</option>
+                                        <option value="Operating Systems">Operating Systems</option>
+                                        <option value="Software Engineering">Software Engineering</option>
+                                        <option value="Computer Architecture">Computer Architecture</option>
+                                    </optgroup>
+                                    <optgroup label="4th Year Subjects">
+                                        <option value="Machine Learning">Machine Learning</option>
+                                        <option value="Artificial Intelligence">Artificial Intelligence</option>
+                                        <option value="Cloud Computing">Cloud Computing</option>
+                                        <option value="Cybersecurity">Cybersecurity</option>
+                                        <option value="Mobile App Development">Mobile App Development</option>
+                                        <option value="Web Development">Web Development</option>
+                                        <option value="Project Management">Project Management</option>
+                                        <option value="Capstone Project">Capstone Project</option>
+                                    </optgroup>
+                                    <optgroup label="Mathematics & Theory">
+                                        <option value="Discrete Mathematics">Discrete Mathematics</option>
+                                        <option value="Linear Algebra">Linear Algebra</option>
+                                        <option value="Statistics">Statistics</option>
+                                        <option value="Theory of Computation">Theory of Computation</option>
+                                    </optgroup>
+                                    <option value="Other">Other</option>
+                                </select>
+                                <select id="quickTaskPriority">
+                                    <option value="low">Low Priority</option>
+                                    <option value="medium" selected>Medium Priority</option>
+                                    <option value="high">High Priority</option>
+                                </select>
+                            </div>
+                            <input type="datetime-local" id="quickTaskDue" required>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-plus"></i> Add Task
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Today's Tasks -->
+                    <div class="card today-tasks-card">
+                        <h3><i class="fas fa-calendar-day"></i> Today's Tasks</h3>
+                        <div id="todayTasksList" class="task-list">
+                            <!-- Tasks will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Progress Overview -->
+                    <div class="card progress-card">
+                        <h3><i class="fas fa-chart-pie"></i> Progress Overview</h3>
+                        <div class="progress-stats">
+                            <div class="progress-item">
+                                <div class="progress-circle" data-progress="0">
+                                    <span class="progress-text">0%</span>
+                                </div>
+                                <span class="progress-label">Daily Goal</span>
+                            </div>
+                            <div class="progress-item">
+                                <div class="progress-circle" data-progress="0">
+                                    <span class="progress-text">0%</span>
+                                </div>
+                                <span class="progress-label">Weekly Goal</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Upcoming Deadlines -->
+                    <div class="card deadlines-card">
+                        <h3><i class="fas fa-exclamation-triangle"></i> Upcoming Deadlines</h3>
+                        <div id="upcomingDeadlines" class="deadline-list">
+                            <!-- Deadlines will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tasks Tab -->
+            <div class="tab-content" id="tasks">
+                <div class="tasks-header">
+                    <h2>Task Management</h2>
+                    <div class="tasks-controls">
+                        <div class="filter-controls">
+                            <select id="taskFilter">
+                                <option value="all">All Tasks</option>
+                                <option value="pending">Pending</option>
+                                <option value="in-progress">In Progress</option>
+                                <option value="completed">Completed</option>
+                                <option value="overdue">Overdue</option>
+                            </select>
+                            <select id="subjectFilter">
+                                <option value="all">All Subjects</option>
+                                <optgroup label="Programming Languages">
+                                    <option value="C Programming">C Programming</option>
+                                    <option value="Java">Java</option>
+                                    <option value="Python">Python</option>
+                                    <option value="C++">C++</option>
+                                    <option value="JavaScript">JavaScript</option>
+                                </optgroup>
+                                <optgroup label="Core CSE Subjects">
+                                    <option value="Data Structures">Data Structures</option>
+                                    <option value="Algorithms">Algorithms</option>
+                                    <option value="Database Management">Database Management</option>
+                                    <option value="Computer Networks">Computer Networks</option>
+                                    <option value="Operating Systems">Operating Systems</option>
+                                    <option value="Software Engineering">Software Engineering</option>
+                                    <option value="Computer Architecture">Computer Architecture</option>
+                                </optgroup>
+                                <optgroup label="4th Year Subjects">
+                                    <option value="Machine Learning">Machine Learning</option>
+                                    <option value="Artificial Intelligence">Artificial Intelligence</option>
+                                    <option value="Cloud Computing">Cloud Computing</option>
+                                    <option value="Cybersecurity">Cybersecurity</option>
+                                    <option value="Mobile App Development">Mobile App Development</option>
+                                    <option value="Web Development">Web Development</option>
+                                    <option value="Project Management">Project Management</option>
+                                    <option value="Capstone Project">Capstone Project</option>
+                                </optgroup>
+                                <optgroup label="Mathematics & Theory">
+                                    <option value="Discrete Mathematics">Discrete Mathematics</option>
+                                    <option value="Linear Algebra">Linear Algebra</option>
+                                    <option value="Statistics">Statistics</option>
+                                    <option value="Theory of Computation">Theory of Computation</option>
+                                </optgroup>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primary" id="addTaskBtn">
+                            <i class="fas fa-plus"></i> Add New Task
+                        </button>
+                    </div>
+                </div>
+                <div id="tasksList" class="tasks-container">
+                    <!-- Tasks will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Calendar Tab -->
+            <div class="tab-content" id="calendar">
+                <div class="calendar-header">
+                    <h2>Study Calendar</h2>
+                    <div class="calendar-controls">
+                        <button id="prevMonth" class="btn btn-secondary">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <span id="currentMonth" class="current-month"></span>
+                        <button id="nextMonth" class="btn btn-secondary">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+                <div id="calendarGrid" class="calendar-grid">
+                    <!-- Calendar will be populated by JavaScript -->
+                </div>
+                <div class="calendar-legend">
+                    <div class="legend-item">
+                        <span class="legend-color high-priority"></span>
+                        High Priority
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color medium-priority"></span>
+                        Medium Priority
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color low-priority"></span>
+                        Low Priority
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color completed"></span>
+                        Completed
+                    </div>
+                </div>
+            </div>
+
+            <!-- Goals Tab -->
+            <div class="tab-content" id="goals">
+                <div class="goals-header">
+                    <h2>Study Goals</h2>
+                    <button class="btn btn-primary" id="addGoalBtn">
+                        <i class="fas fa-plus"></i> Add New Goal
+                    </button>
+                </div>
+                <div id="goalsList" class="goals-container">
+                    <!-- Goals will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Analytics Tab -->
+            <div class="tab-content" id="analytics">
+                <div class="analytics-header">
+                    <h2>Study Analytics</h2>
+                    <div class="time-range-selector">
+                        <button class="btn btn-secondary active" data-range="week">This Week</button>
+                        <button class="btn btn-secondary" data-range="month">This Month</button>
+                        <button class="btn btn-secondary" data-range="year">This Year</button>
+                    </div>
+                </div>
+                <div class="analytics-grid">
+                    <div class="card analytics-card">
+                        <h3>Task Completion Rate</h3>
+                        <div class="chart-container">
+                            <canvas id="completionChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="card analytics-card">
+                        <h3>Subject Distribution</h3>
+                        <div class="chart-container">
+                            <canvas id="subjectChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="card analytics-card">
+                        <h3>Study Streak</h3>
+                        <div class="streak-display">
+                            <div class="streak-number" id="streakNumber">0</div>
+                            <div class="streak-label">Days</div>
+                        </div>
+                    </div>
+                    <div class="card analytics-card">
+                        <h3>Productivity Timeline</h3>
+                        <div class="timeline-container" id="productivityTimeline">
+                            <!-- Timeline will be populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Tab -->
+            <div class="tab-content" id="profile">
+                <div class="profile-header">
+                    <h2>Student Profile</h2>
+                    <button class="btn btn-primary" id="editProfileBtn">
+                        <i class="fas fa-edit"></i> Edit Profile
+                    </button>
+                </div>
+                <div class="profile-grid">
+                    <!-- Personal Information -->
+                    <div class="card profile-card">
+                        <h3><i class="fas fa-user"></i> Personal Information</h3>
+                        <div class="profile-info">
+                            <div class="info-item">
+                                <label>Full Name</label>
+                                <span id="profileFullName">-</span>
+                            </div>
+                            <div class="info-item">
+                                <label>Email</label>
+                                <span id="profileEmail">-</span>
+                            </div>
+                            <div class="info-item">
+                                <label>Student ID</label>
+                                <span id="profileStudentId">-</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Academic Information -->
+                    <div class="card profile-card">
+                        <h3><i class="fas fa-graduation-cap"></i> Academic Information</h3>
+                        <div class="profile-info">
+                            <div class="info-item">
+                                <label>Department</label>
+                                <span id="profileDepartment">-</span>
+                            </div>
+                            <div class="info-item">
+                                <label>Academic Year</label>
+                                <span id="profileYear">-</span>
+                            </div>
+                            <div class="info-item">
+                                <label>College/University</label>
+                                <span id="profileCollege">-</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Study Statistics -->
+                    <div class="card profile-card">
+                        <h3><i class="fas fa-chart-bar"></i> Study Statistics</h3>
+                        <div class="stats-grid">
+                            <div class="stat-box">
+                                <div class="stat-number" id="profileTotalTasks">0</div>
+                                <div class="stat-label">Total Tasks</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number" id="profileCompletedTasks">0</div>
+                                <div class="stat-label">Completed</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number" id="profileActiveGoals">0</div>
+                                <div class="stat-label">Active Goals</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number" id="profileStudyStreak">0</div>
+                                <div class="stat-label">Study Streak</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recent Activity -->
+                    <div class="card profile-card activity-card">
+                        <h3><i class="fas fa-history"></i> Recent Activity</h3>
+                        <div id="recentActivity" class="activity-list">
+                            <!-- Activity items will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Study Progress -->
+                    <div class="card profile-card">
+                        <h3><i class="fas fa-trophy"></i> Achievements</h3>
+                        <div class="achievements-grid" id="achievementsList">
+                            <!-- Achievements will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Account Settings -->
+                    <div class="card profile-card">
+                        <h3><i class="fas fa-cog"></i> Account Settings</h3>
+                        <div class="settings-list">
+                            <div class="setting-item">
+                                <label>Email Notifications</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="emailNotifications">
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+                            <div class="setting-item">
+                                <label>Study Reminders</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="studyReminders" checked>
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+                            <div class="setting-item">
+                                <label>Dark Mode</label>
+                                <label class="switch">
+                                    <input type="checkbox" id="darkMode">
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="profile-actions">
+                            <button class="btn btn-secondary" id="changePasswordBtn">
+                                <i class="fas fa-key"></i> Change Password
+                            </button>
+                            <button class="btn btn-danger" id="deleteAccountBtn">
+                                <i class="fas fa-trash"></i> Delete Account
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Profile Edit Modal -->
+    <div id="profileModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Edit Profile</h3>
+                <button class="close-btn" id="closeProfileModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="profileForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="editFirstName">First Name</label>
+                        <input type="text" id="editFirstName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="editLastName">Last Name</label>
+                        <input type="text" id="editLastName" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="editStudentId">Student ID</label>
+                    <input type="text" id="editStudentId">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="editYear">Academic Year</label>
+                        <select id="editYear">
+                            <option value="">Select Year</option>
+                            <option value="1st Year">1st Year</option>
+                            <option value="2nd Year">2nd Year</option>
+                            <option value="3rd Year">3rd Year</option>
+                            <option value="4th Year">4th Year</option>
+                            <option value="Graduate">Graduate</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="editDepartment">Department</label>
+                        <select id="editDepartment">
+                            <option value="">Select Department</option>
+                            <option value="Computer Science Engineering">Computer Science Engineering</option>
+                            <option value="Information Technology">Information Technology</option>
+                            <option value="Electronics & Communication">Electronics & Communication</option>
+                            <option value="Mechanical Engineering">Mechanical Engineering</option>
+                            <option value="Civil Engineering">Civil Engineering</option>
+                            <option value="Electrical Engineering">Electrical Engineering</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="editCollege">College/University</label>
+                    <input type="text" id="editCollege">
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary" id="cancelProfileEdit">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal for Adding/Editing Tasks -->
+    <div id="taskModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Add New Task</h3>
+                <button class="close-btn" id="closeModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="taskForm">
+                <div class="form-group">
+                    <label for="taskTitle">Task Title *</label>
+                    <input type="text" id="taskTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="taskDescription">Description</label>
+                    <textarea id="taskDescription" rows="3"></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="taskSubject">Subject *</label>
+                        <select id="taskSubject" required>
+                            <option value="">Select Subject</option>
+                            <optgroup label="Programming Languages">
+                                <option value="C Programming">C Programming</option>
+                                <option value="Java">Java</option>
+                                <option value="Python">Python</option>
+                                <option value="C++">C++</option>
+                                <option value="JavaScript">JavaScript</option>
+                            </optgroup>
+                            <optgroup label="Core CSE Subjects">
+                                <option value="Data Structures">Data Structures</option>
+                                <option value="Algorithms">Algorithms</option>
+                                <option value="Database Management">Database Management</option>
+                                <option value="Computer Networks">Computer Networks</option>
+                                <option value="Operating Systems">Operating Systems</option>
+                                <option value="Software Engineering">Software Engineering</option>
+                                <option value="Computer Architecture">Computer Architecture</option>
+                            </optgroup>
+                            <optgroup label="4th Year Subjects">
+                                <option value="Machine Learning">Machine Learning</option>
+                                <option value="Artificial Intelligence">Artificial Intelligence</option>
+                                <option value="Cloud Computing">Cloud Computing</option>
+                                <option value="Cybersecurity">Cybersecurity</option>
+                                <option value="Mobile App Development">Mobile App Development</option>
+                                <option value="Web Development">Web Development</option>
+                                <option value="Project Management">Project Management</option>
+                                <option value="Capstone Project">Capstone Project</option>
+                            </optgroup>
+                            <optgroup label="Mathematics & Theory">
+                                <option value="Discrete Mathematics">Discrete Mathematics</option>
+                                <option value="Linear Algebra">Linear Algebra</option>
+                                <option value="Statistics">Statistics</option>
+                                <option value="Theory of Computation">Theory of Computation</option>
+                            </optgroup>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="taskPriority">Priority</label>
+                        <select id="taskPriority">
+                            <option value="low">Low</option>
+                            <option value="medium" selected>Medium</option>
+                            <option value="high">High</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="taskDueDate">Due Date *</label>
+                        <input type="datetime-local" id="taskDueDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="taskEstimatedTime">Estimated Time (hours)</label>
+                        <input type="number" id="taskEstimatedTime" min="0.5" step="0.5" placeholder="2.5">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="taskStatus">Status</label>
+                    <select id="taskStatus">
+                        <option value="pending">Pending</option>
+                        <option value="in-progress">In Progress</option>
+                        <option value="completed">Completed</option>
+                    </select>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary" id="cancelTask">Cancel</button>
+                    <button type="submit" class="btn btn-primary" id="saveTask">Save Task</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal for Adding/Editing Goals -->
+    <div id="goalModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="goalModalTitle">Add New Goal</h3>
+                <button class="close-btn" id="closeGoalModal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <form id="goalForm">
+                <div class="form-group">
+                    <label for="goalTitle">Goal Title *</label>
+                    <input type="text" id="goalTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="goalDescription">Description</label>
+                    <textarea id="goalDescription" rows="3"></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="goalType">Goal Type</label>
+                        <select id="goalType">
+                            <option value="daily">Daily Goal</option>
+                            <option value="weekly">Weekly Goal</option>
+                            <option value="monthly">Monthly Goal</option>
+                            <option value="custom">Custom Goal</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="goalTarget">Target Value</label>
+                        <input type="number" id="goalTarget" min="1" placeholder="5">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="goalDeadline">Deadline</label>
+                    <input type="date" id="goalDeadline">
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary" id="cancelGoal">Cancel</button>
+                    <button type="submit" class="btn btn-primary" id="saveGoal">Save Goal</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Notification Container -->
+    <div id="notificationContainer" class="notification-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
